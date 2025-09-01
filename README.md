@@ -50,7 +50,7 @@ This repository contains my solution to the **freeCodeCamp Data Visualization Ce
 ## Demo
 
 You can view the live version of this project here:    
-**[Chropleth Map Live App](https://dallatikes.github.io/freeCodeCamp-d3-chropleth/)**
+**[Chropleth Map Live App](https://dallatikes.github.io/freeCodeCamp-d3-choropleth/)**
 
 
 ## Running Locally
