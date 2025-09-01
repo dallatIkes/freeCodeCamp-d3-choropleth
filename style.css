@@ -1,0 +1,86 @@
+/* General page styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #f9fafb;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+#map {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+#map:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Titles */
+#title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #1f2937;
+}
+
+#description {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #4b5563;
+    margin-bottom: 20px;
+}
+
+/* SVG styling */
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Counties */
+.county {
+    stroke: #fff;
+    stroke-width: 0.4;
+    transition: opacity 0.2s ease;
+}
+
+.county:hover {
+    opacity: 0.7;
+    cursor: pointer;
+}
+
+/* Tooltip */
+#tooltip {
+    position: absolute;
+    pointer-events: none;
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    color: #111827;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    transition: opacity 0.2s ease;
+    line-height: 1.4;
+}
+
+/* Legend */
+#legend {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+#legend rect {
+    stroke: #e5e7eb;
+    stroke-width: 0.2;
+}
